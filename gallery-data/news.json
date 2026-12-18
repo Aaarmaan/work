@@ -6,9 +6,32 @@
   "Gagosian",
   "خبرآنلاین",
   "ویستا",
-  "مؤسسه توسعه هنرهای تجسمی معاصر"
+  "مؤسسه توسعه هنرهای تجسمی معاصر",
+  "Tate",
+  "Artnet News",
+  "World Photography Organisation"
  ],
  "items": [
+  {
+   "id": "turner-prize-2026",
+   "category": "foreign",
+   "headline_fa": "جایزه ترنر ۲۰۲۶ به اجرای گفتاری سیمئون بارکلی رسید",
+   "summary_fa": "سیمئون بارکلی، هنرمند بریتانیایی، جایزه ۲۵ هزار پوندی ترنر ۲۰۲۶ را برای اجرای گفتاری یک‌ساعته «ویرانه» گرفت؛ اثری درباره طبقه، مردانگی و هویت بریتانیایی در شمال پساصنعتی انگلستان. نمایشگاه چهار نامزد نهایی در موزه هنر مدرن میدلزبرو تا ۲۹ مارس ۲۰۲۷ ادامه دارد و سه نامزد دیگر هرکدام ۱۰ هزار پوند می‌گیرند.",
+   "date": "2026-12-10",
+   "source": "Tate",
+   "url": "https://www.tate.org.uk/press/press-releases/simeon-barclay-wins-turner-prize-2026",
+   "image": ""
+  },
+  {
+   "id": "beeple-art-basel-qatar",
+   "category": "foreign",
+   "headline_fa": "ربات‌های انسان‌نمای بیپل در آرت‌بازل قطر؛ بخش هنر دیجیتال به خاورمیانه می‌رسد",
+   "summary_fa": "بیپل در آرت‌بازل قطر از «انسان‌های معمولی» رونمایی می‌کند؛ گروهی ربات انسان‌نمای حدود یک‌ونیم‌متری که به بازدیدکننده نزدیک می‌شوند و چاپلوسی می‌کنند. این چیدمان نخستین بخش Zero 10 آرت‌بازل در دوحه و نخستین پروژه بیپل در منطقه خاورمیانه، شمال آفریقا و جنوب آسیاست و میل هوش مصنوعی به راضی‌کردن انسان را موضوع خود می‌کند.",
+   "date": "2026-12-14",
+   "source": "Artnet News",
+   "url": "https://news.artnet.com/market/beeple-art-basel-qatar-2848633",
+   "image": "https://news.artnet.com/app/news-upload/2026/12/GettyImages-2275029210-1024x683.jpg"
+  },
   {
    "id": "hirst-shanghai",
    "category": "foreign",
@@ -40,16 +63,6 @@
    "image": "https://cdn.sanity.io/images/cxgd3urn/production/7daae7649932c6ec27a688c8c61f85e1357d85fe-2500x1735.jpg?rect=0,1,2500,1734&w=1920&h=1332&q=85&fit=crop&auto=format"
   },
   {
-   "id": "charpenel-elmuseo",
-   "category": "foreign",
-   "headline_fa": "مدیر موزه دل باریو پس از یک دهه کنار می‌رود",
-   "summary_fa": "پاتریک شارپنل، مدیر اجرایی موزه دل باریو در نیویورک، سال ۲۰۲۷ پس از ده سال مدیریت این نهاد هنر لاتین کنار می‌رود. او که پیش‌تر مدیر موزه خومکس مکزیکوسیتی بود، به‌عنوان کیوریتور مهمان برای دو نمایشگاه بزرگ ۲۰۲۸ می‌ماند و موزه جست‌وجو برای مدیر تازه را آغاز می‌کند.",
-   "date": "2026-12-17",
-   "source": "Hyperallergic",
-   "url": "https://hyperallergic.com/patrick-charpenel-to-step-down-from-el-museo-del-barrio/",
-   "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w640/format/webp/2026/12/unnamed--4-.jpg"
-  },
-  {
    "id": "guggenheim-abudhabi",
    "category": "foreign",
    "headline_fa": "گوگنهایم ابوظبی پس از بیست سال انتظار باز شد",
@@ -67,16 +80,6 @@
    "date": "2026-12-15",
    "source": "خبرآنلاین",
    "url": "https://vista.ir/2612/216/zzg8x/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%D8%B1%D9%88%D8%B4-%D8%A2%D8%AB%D8%A7%D8%B1-%D9%87%D9%86%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D8%AC%D8%B3%D9%85%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B1%D9%85%D8%A7%D9%86",
-   "image": ""
-  },
-  {
-   "id": "fajr-tajasomi-19",
-   "category": "domestic",
-   "headline_fa": "فراخوان نوزدهمین جشنواره هنرهای تجسمی فجر تا یک دی تمدید شد",
-   "summary_fa": "مهلت ارسال آثار به نوزدهمین جشنواره هنرهای تجسمی فجر و بخش رقابتی «طوبای زرین» تا یک دی تمدید شد. جشنواره در ده رشته از نقاشی و مجسمه‌سازی تا رسانه‌های هنری جدید، بهمن‌ماه در موزه هنرهای معاصر تهران و مراکز معتبر استان‌ها برگزار می‌شود و برگزیده هر رشته تندیس طوبای زرین و ۲۰۰ میلیون تومان می‌گیرد.",
-   "date": "2026-12-07",
-   "source": "مؤسسه توسعه هنرهای تجسمی معاصر",
-   "url": "https://www.instagram.com/p/DgnfnEDIKED/",
    "image": ""
   },
   {
@@ -139,6 +142,20 @@
    "fee": "در منبع اعلام نشده",
    "source": "فستیوارت / Casa degli Artisti",
    "url": "https://www.festivart.ir/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b1%d8%b2%db%8c%d8%af%d9%86%d8%b3%db%8c-%d9%87%d9%86%d8%b1%d9%87%d8%a7%db%8c-%d8%aa%d8%ac%d8%b3%d9%85%db%8c%d8%8c-%d8%a7%d8%ac%d8%b1%d8%a7-%d9%88-%d8%b7-2/",
+   "image": ""
+  },
+  {
+   "id": "call-sony-photo-2027",
+   "category": "calls",
+   "headline_fa": "جوایز جهانی عکاسی سونی ۲۰۲۷؛ بخش تک‌عکس رایگان و جهانی",
+   "summary_fa": "بخش تک‌عکس جوایز جهانی عکاسی سونی در ده دسته برگزار می‌شود و هر شرکت‌کننده تا سه عکسِ گرفته‌شده در سال ۲۰۲۶ را رایگان می‌فرستد. عکس‌ها باید JPEG با داده EXIF باشند و برنده کلی در آوریل ۲۰۲۷ اعلام می‌شود.",
+   "date": "2026-12-18",
+   "deadline": "2027-01-05",
+   "deadline_fa": "۵ ژانویه ۲۰۲۷، ساعت ۱۶ به وقت گرینویچ",
+   "eligibility": "همه عکاسان جهان؛ تا سه عکس گرفته‌شده در ۲۰۲۶",
+   "fee": "رایگان",
+   "source": "World Photography Organisation",
+   "url": "https://www.worldphoto.org/sony-world-photography-awards/single-image",
    "image": ""
   },
   {
